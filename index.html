@@ -1,782 +1,511 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de-CH">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dardan Ibri – Entwickler für Menschen & Business</title>
-  <meta name="description" content="Verbindung von Logik und Emotion für messbares Wachstum. Strukturen gestalten, Menschen stärken, Klarheit schaffen.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dardan Ibri | Sales, Business Development, Leadership &amp; technisches Verständnis</title>
+  <meta name="description" content="Dardan Ibri verbindet B2B- und B2C-Vertrieb, Business Development und Leadership mit technischem Verständnis sowie Erfahrung in Training, Kundenentwicklung und Vertriebsstrukturen.">
+  <meta name="theme-color" content="#06162F">
+  <meta name="color-scheme" content="light">
 
-  <style>
-    :root{
-      --royal:#1F4E79; --yellow:#F6C90E; --ink:#0F1822; --paper:#FFFFFF; --cloud:#F5F7FB; --muted:#6C7A89;
-      --warm:#C9AE79;
-      --h1:clamp(2.4rem,3.4vw,4.2rem); --h2:clamp(1.6rem,2.4vw,2.6rem); --h3:clamp(1.2rem,1.6vw,1.6rem);
-      --lead:clamp(1.05rem,1.15vw,1.125rem); --body:clamp(1rem,1.05vw,1.0625rem);
-      --radius-xl:22px; --radius-lg:16px; --radius:12px;
-      --shadow-card:0 12px 30px rgba(7,18,33,.08); --shadow-soft:0 8px 20px rgba(7,18,33,.06);
-      --glow-blue:0 0 20px rgba(31,78,121,.25); --glow-yellow:0 0 20px rgba(246,201,14,.3);
-      --speed:300ms; --header-h:68px;
-    }
-    *,*::before,*::after{box-sizing:border-box}
-    html,body{height:100%;scroll-behavior:smooth}
-    body{
-      margin:0;color:var(--ink);
-      background:
-        radial-gradient(1200px 600px at 100% -20%, rgba(31,78,121,.08), transparent 60%),
-        radial-gradient(900px 500px at -10% 110%, rgba(246,201,14,.10), transparent 60%),
-        var(--cloud);
-      font-family:"Lato",system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
-      line-height:1.6; letter-spacing:.2px;
-      padding-top:var(--header-h);
-    }
-    h1,h2,h3{font-family:"Poppins";margin:0 0 .6rem}
-    h1{font-size:var(--h1);line-height:1.08;letter-spacing:-.5px}
-    h2{font-size:var(--h2);line-height:1.2;letter-spacing:-.2px}
-    h3{font-size:var(--h3);line-height:1.3}
-    p{margin:0 0 1rem;font-size:var(--body)}
-    .lead{font-size:var(--lead);opacity:.92}
-    .accent-yellow{color:var(--yellow)}
-    .blue{color:var(--royal)}
-    .warm{color:var(--warm)}
-    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-    a{color:inherit;text-decoration:none}
-    img{display:block;max-width:100%;height:auto}
-    .wrap{width:min(1200px,92vw);margin-inline:auto}
-    section{padding:clamp(42px,7.2vw,92px) 0; scroll-margin-top:calc(var(--header-h) + 14px);}
+  <link rel="canonical" href="https://dardanibri.com/">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/web/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/web/apple-touch-icon.png">
 
-    /* ====== NAV ====== */
-    header{
-      position:fixed; top:0; left:0; right:0; z-index:1000;
-      backdrop-filter:saturate(140%) blur(8px);
-      background:color-mix(in srgb, #ffffff 86%, transparent);
-      border-bottom:1px solid rgba(15,24,34,.06);
-      height:var(--header-h);
-    }
-    .nav{height:100%; display:flex;align-items:center;justify-content:space-between;gap:1rem}
-    .brand{display:flex;align-items:center;gap:.75rem;font-family:"Poppins";font-weight:700;letter-spacing:.3px;cursor:pointer}
-    .brand-badge{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:var(--royal);color:var(--paper);font-size:.95rem;box-shadow:var(--glow-blue)}
-    .menu{display:flex;gap:1.1rem;align-items:center;font-weight:600;font-family:"Poppins";font-size:.95rem}
-    .menu a{opacity:.78;padding:.4rem .6rem;border-radius:10px;transition:opacity .25s,background .25s,transform .25s}
-    .menu a:hover{opacity:1;background:#eff4fb;transform:translateY(-1px)}
-    .menu a.active{opacity:1;background:#eff4fb}
-    .cta{background:var(--royal);color:var(--paper);padding:.52rem .8rem;border-radius:12px;box-shadow:var(--glow-blue);border:1px solid #163756}
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="de_CH">
+  <meta property="og:site_name" content="Dardan Ibri">
+  <meta property="og:title" content="Dardan Ibri | Sales, Business Development, Leadership &amp; technisches Verständnis">
+  <meta property="og:description" content="B2B- und B2C-Vertrieb, Business Development und Leadership verbunden mit technischem Verständnis, Training und Kundenentwicklung.">
+  <meta property="og:url" content="https://dardanibri.com/">
+  <meta property="og:image" content="https://dardanibri.com/assets/images/web/social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dardan Ibri – Technik, Vertrieb und Leadership">
 
-    /* Hamburger / Drawer – Basis: auf Desktop verbergen */
-    .hamburger, .drawer, .drawer-scrim{display:none}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dardan Ibri | Sales, Business Development &amp; Leadership">
+  <meta name="twitter:description" content="B2B- und B2C-Vertrieb, Leadership und Geschäftsentwicklung auf einem starken technischen Fundament.">
+  <meta name="twitter:image" content="https://dardanibri.com/assets/images/web/social-preview.jpg">
 
-    /* ====== HERO ====== */
-    .hero{padding:clamp(48px,9vw,110px) 0 clamp(24px,6vw,70px)}
-    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:min(5vw,60px);align-items:center}
-    .badge{display:inline-flex;gap:.6rem;align-items:center;padding:.48rem .9rem;border-radius:14px;background:#EEF5FF;border:1px solid #D9E6F7;color:#103A5C;font-weight:800;font-family:"Poppins";letter-spacing:.2px;font-size:.9rem}
-    .hero h1{letter-spacing:-.6px}
-    .hero h1 .line{display:block}
-    .hero .actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1rem}
-    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.1rem;border-radius:14px;font-family:"Poppins";font-weight:600;border:1px solid #1b3f63;background:var(--royal);color:var(--paper);box-shadow:var(--glow-blue);transition:transform var(--speed),box-shadow var(--speed),filter var(--speed)}
-    .btn.secondary{background:var(--paper);color:#173653;border:1px solid #d5e2f2;box-shadow:var(--shadow-soft)}
-    .btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
-    .btn:focus-visible{outline:3px solid rgba(246,201,14,.65);outline-offset:2px}
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="module" src="/assets/js/main.js"></script>
 
-    /* Karte + BEFORE/AFTER */
-    .hero-card{background:linear-gradient(160deg,#0f2c48 0%,#1F4E79 65%,#244f7d 100%);border:1px solid #123b60;color:var(--paper);border-radius:var(--radius-xl);padding:14px;box-shadow:var(--glow-blue)}
-    .hero-card-inner{position:relative;overflow:hidden;border-radius:calc(var(--radius-xl) - 6px);background:radial-gradient(900px 400px at 120% -10%, rgba(246,201,14,.12), transparent 60%)}
-
-    .ba{ --split:90; position:relative; aspect-ratio:4/4.8; overflow:hidden; touch-action:none; }
-    .ba img{
-      position:absolute; inset:0; width:100%; height:100%;
-      object-fit:cover;
-      /* ADJUSTED: Logik-Bild wieder höher (Kopf frei) */
-      object-position:center 8%;
-      user-select:none; pointer-events:none;
-    }
-    .ba .after{
-      clip-path: inset(0 0 0 calc(var(--split)*1%));
-      /* ADJUSTED: Emotion etwas höher, wie im alten Code */
-      object-position:center 18%;
-    }
-    .ba .handle{ position:absolute; inset:0; }
-    .ba .line{ position:absolute; top:0; bottom:0; left:calc(var(--split)*1%); width:2px; background:rgba(255,255,255,.9); border-radius:2px; box-shadow:0 0 0 1px rgba(0,0,0,.08); }
-    .ba .knob{ position:absolute; left:calc(var(--split)*1%); top:50%; transform:translate(-50%,-50%); width:34px; height:34px; border-radius:50%; background:rgba(255,255,255,.9); border:1px solid rgba(0,0,0,.08); display:grid; place-items:center; box-shadow:0 4px 10px rgba(0,0,0,.15); font:600 12px/1 "Poppins"; color:#0f2c48; }
-    .ba input[type="range"]{ position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:ew-resize; }
-
-    .hero-name{position:absolute;left:14px;bottom:14px;padding:.6rem .9rem;border-radius:12px;backdrop-filter:blur(6px);background:color-mix(in srgb,#102e4b 55%, rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.18);font-family:"Poppins";font-weight:600;letter-spacing:.2px}
-
-    /* ====== GENERIC ====== */
-    .section-title{display:flex;align-items:center;gap:.7rem;margin-bottom:1.2rem}
-    .section-title .dot{width:10px;height:10px;border-radius:999px;background:var(--yellow);box-shadow:var(--glow-yellow)}
-    .muted{color:var(--muted)}
-    .card{background:var(--paper);border:1px solid #E8EEF7;border-radius:var(--radius-xl);padding:clamp(18px,2.2vw,26px);box-shadow:var(--shadow-card);transition:transform var(--speed),box-shadow var(--speed),border-color var(--speed)}
-    .card:hover{transform:translateY(-3px)}
-
-    /* ====== Vision & Mission ====== */
-    .vm{display:grid;grid-template-columns:1fr 1fr;gap:min(3.5vw,36px)}
-    .vm .card{position:relative;overflow:hidden}
-    .vm .card::after{content:"";position:absolute;inset:-2px;border-radius:inherit;pointer-events:none;z-index:0;box-shadow:inset 0 0 0 0 rgba(0,0,0,0);transition:box-shadow var(--speed)}
-    .vm .card:hover::after{box-shadow:0 0 0 2px color-mix(in srgb, var(--royal) 16%, transparent), 0 0 22px 6px color-mix(in srgb, var(--yellow) 28%, transparent)}
-    .vm .card[data-theme="yellow"]:hover::after{box-shadow:0 0 0 2px color-mix(in srgb, var(--yellow) 18%, transparent), 0 0 22px 6px color-mix(in srgb, var(--royal) 32%, transparent)}
-
-    /* ====== Werte ====== */
-    .werte{display:grid;grid-template-columns:repeat(3,1fr);gap:min(2.4vw,22px)}
-    .value{background:var(--paper);border:1px solid #E6ECF5;border-radius:var(--radius-lg);padding:18px;display:flex;gap:14px;align-items:flex-start;box-shadow:var(--shadow-soft);transition:transform var(--speed),box-shadow var(--speed),border-color var(--speed)}
-    .value:hover{transform:translateY(-3px);border-color:#d9e4f2;box-shadow:0 10px 24px rgba(15,24,34,.08)}
-    .vicon{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#F2F7FF;border:1px solid #DFEAF7;flex:0 0 40px}
-    .vicon svg{width:22px;height:22px;stroke:#1F4E79}
-    .value .label{font-family:"Poppins";font-weight:800;font-size:1.12rem;letter-spacing:.1px;margin-bottom:.1rem}
-    .werte .value:nth-child(2){background:#fff;border-color:#F6E79C;box-shadow:0 10px 28px rgba(246,201,14,.22)}
-    .werte .value:nth-child(2):hover{box-shadow:0 14px 34px rgba(246,201,14,.28);transform:translateY(-2px)}
-
-    /* ====== Über mich ====== */
-    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:min(4vw,48px);align-items:center}
-    .about .photo{border-radius:var(--radius-xl);overflow:hidden;border:1px solid #DDE7F5;box-shadow:var(--shadow-card)}
-    .about .photo img{aspect-ratio:4/3;object-fit:cover}
-    #about p strong{font-weight:600} #about p{font-weight:400}
-
-    .callout{background:#FFFBEA;border:1px solid #F3E9AA;border-radius:16px;padding:16px 18px;box-shadow:var(--shadow-soft);font-family:"Lato"}
-    .callout p{margin:0} .callout p + p{margin-top:10px}
-    .callout strong{font-weight:700}
-
-    /* ====== Timeline */
-    .timeline{margin-top:18px}
-    .tl-item{display:grid;grid-template-columns:110px 26px 1fr;gap:18px;align-items:start;padding:8px 0 14px}
-    .tl-item .year{font-family:"Poppins";font-weight:700;color:#0F1822}
-    .tl-item .node{width:12px;height:12px;border-radius:50%;margin-top:6px;background:var(--yellow);border:2px solid var(--royal);box-shadow:0 0 0 5px rgba(31,78,121,.12)}
-    .tl-item .text{color:#283746}
-
-    /* ====== Heute ====== */
-    .heute{display:grid;grid-template-columns:1fr 1fr;gap:min(3.2vw,32px)}
-    .subtle{background:#0f2c48;color:var(--paper);border:1px solid #123b60;box-shadow:var(--glow-blue)}
-
-    /* ====== KPIs ====== */
-    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:min(2.6vw,28px)}
-    .kpi{position:relative;overflow:visible;background:var(--paper);border:1px solid #E6ECF5;border-radius:var(--radius-xl);padding:22px;box-shadow:0 8px 20px rgba(15,24,34,.06);transition:transform var(--speed),box-shadow var(--speed)}
-    .kpi:hover{transform:translateY(-4px)}
-    .kpi[data-tone="blue"]:hover{box-shadow:0 0 0 2px rgba(246,201,14,.25),0 16px 34px rgba(31,78,121,.28)}
-    .kpi[data-tone="yellow"]:hover{box-shadow:0 0 0 2px rgba(31,78,121,.25),0 16px 34px rgba(246,201,14,.28)}
-    .kpi .big{font-family:"Poppins";font-weight:800;font-size:clamp(1.6rem,3.2vw,2.4rem);line-height:1;color:var(--royal)}
-    .kpi[data-tone="yellow"] .big{color:var(--yellow)}
-    .kpi .label{font-family:"Poppins";font-weight:700;margin-top:.45rem}
-    .kpi p{color:#425466;margin-top:.35rem}
-    .kpi:focus-visible{outline:3px solid rgba(246,201,14,.45);outline-offset:2px}
-    .subtle .kpi{color:#0F1822} .subtle .kpi .label{color:#0F1822} .subtle .kpi p{color:#425466}
-    .subtle .kpi .big{color:var(--royal)} .subtle .kpi[data-tone="yellow"] .big{color:var(--yellow)}
-    .subtle .kpi[data-tone="blue"]:hover{box-shadow:0 0 0 2px rgba(255,255,255,.75),0 0 0 5px rgba(31,78,121,.25),0 16px 34px rgba(31,78,121,.28)}
-    .subtle .kpi[data-tone="yellow"]:hover{box-shadow:0 0 0 2px rgba(255,255,255,.75),0 0 0 5px rgba(246,201,14,.28),0 16px 34px rgba(246,201,14,.28)}
-
-    /* ====== Logos */
-    .logos{ display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:min(3vw,26px); justify-items:center; align-items:center; max-width:1000px; margin-inline:auto; }
-    .logos .logo{ background:var(--paper); border:1px solid #E6ECF5; border-radius:14px; padding:12px; aspect-ratio:5/3; width:100%; max-width:320px; display:grid; place-items:center; box-shadow:var(--shadow-soft); transition:transform var(--speed),box-shadow var(--speed); }
-    .logos .logo:hover{ transform:translateY(-3px); box-shadow:var(--shadow-card) }
-    :root{ --logo-h-desktop:140px; --logo-h-mobile:72px; }
-    .logos .logo img{ width:auto; height:auto; max-height:min(var(--logo-h-desktop),90%); max-width:96%; object-fit:contain; }
-    @media (max-width:560px){
-      .logos{ grid-template-columns: repeat(2,1fr) }
-      .logos .logo img{ max-height:min(var(--logo-h-mobile),78%); max-width:96%; }
-    }
-
-    /* ====== Slider (Einblicke) */
-    .slider{position:relative;border-radius:var(--radius-xl);overflow:hidden;border:1px solid #DDE7F5;background:#0b2641;box-shadow:var(--shadow-card)}
-    .slides{display:flex;transition:transform 700ms ease;will-change:transform}
-    .slide{min-width:100%}
-    .slide img{width:100%;height:62vh;min-height:360px;object-fit:contain;background:#0b2641}
-    .nav-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:5;background:rgba(255,255,255,.85);border:1px solid #d9e4f2;width:42px;height:42px;display:grid;place-items:center;border-radius:12px;cursor:pointer;transition:background var(--speed),transform var(--speed)}
-    .nav-btn:hover{background:#fff;transform:translateY(-50%) scale(1.04)}
-    .nav-prev{left:12px}.nav-next{right:12px}
-    .dots{position:absolute;left:50%;transform:translateX(-50%);bottom:12px;display:flex;gap:8px;z-index:4}
-    .dot{width:9px;height:9px;border-radius:999px;background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.08);cursor:pointer}
-    .dot.active{background:var(--yellow);box-shadow:var(--glow-yellow)}
-
-    /* ====== Slogan */
-    .slogan{padding:clamp(60px,10vw,120px) 0;border-top:1px solid #E6ECF5;border-bottom:1px solid #E6ECF5;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,0) 0%,#ffffff 35%)}
-    .slogan .quote{font-family:"Poppins";font-weight:800;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.33}
-    .quote .line{display:block;margin:.18em 0;opacity:0;transform:translateY(8px)}
-    .slogan.appear .quote .line{animation:sloganRise .7s ease forwards}
-    .slogan.appear .quote .line:nth-child(2){animation-delay:.12s}
-    .slogan.appear .quote .line:nth-child(3){animation-delay:.24s}
-    @keyframes sloganRise{to{opacity:1;transform:none}}
-    .slogan .accent-yellow{color:var(--yellow);background-image:linear-gradient(to right, rgba(246,201,14,.45), rgba(246,201,14,.45));background-size:0% .18em;background-position:0 92%;background-repeat:no-repeat;text-shadow:0 1px 0 #fff, 0 0 14px rgba(246,201,14,.20);transition:background-size .9s ease}
-    .slogan.appear .accent-yellow{background-size:100% .18em}
-
-    /* ====== Kontakt */
-    .contact{display:grid;grid-template-columns:repeat(3,1fr);gap:min(3.2vw,32px)}
-    .contact .card{height:100%}
-    .list{display:grid;gap:.6rem;margin-top:.6rem}
-    .pill{display:inline-flex;align-items:center;gap:.55rem;padding:.6rem 1rem;border-radius:999px;background:#F2F7FF;border:1px solid #D9E6F7;font-family:"Poppins";font-weight:600;font-size:.95rem;line-height:1.25}
-    .pill:hover{box-shadow:0 0 0 2px rgba(246,201,14,.25)}
-
-    footer{border-top:1px solid #E6ECF5;padding:22px 0;color:#5c6a78;font-size:.95rem;background:var(--paper)}
-
-    /* Spacing + responsive */
-    .sp-xxs{height:10px}.sp-xs{height:16px}.sp-sm{height:24px}.sp-md{height:36px}.sp-lg{height:54px}
-    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:min(3vw,28px)}
-    .fade-in{opacity:0;transform:translateY(14px);transition:opacity 900ms ease,transform 900ms ease}
-    .fade-in.appear{opacity:1;transform:none}
-
-    /* ====== Mobile (Hamburger & Drawer sichtbar) */
-    @media (max-width:980px){
-      .hero-grid,.about,.heute{grid-template-columns:1fr}
-      .vm{grid-template-columns:1fr}
-      .werte{grid-template-columns:1fr}
-      .kpis{grid-template-columns:1fr 1fr}
-      .logos{grid-template-columns:repeat(3,1fr)}
-      .slide img{height:46vh}
-      .contact{grid-template-columns:1fr}
-    }
-    @media (max-width:560px){
-      .menu{display:none}
-      .kpis{grid-template-columns:1fr}
-      .logos{grid-template-columns:repeat(2,1fr)}
-
-      .hamburger{display:grid; position:fixed; top:12px; right:12px; z-index:1100;
-        width:46px; height:46px; place-items:center; background:#fff; border:1px solid #d9e4f2;
-        border-radius:14px; box-shadow:0 8px 20px rgba(15,24,34,.12);
-      }
-      .drawer{display:block; position:fixed; top:10px; right:10px; z-index:1110;
-        width:min(86vw,360px); border-radius:18px; padding:12px;
-        background:#fff; border:1px solid #E6ECF5; box-shadow:0 16px 40px rgba(15,24,34,.18);
-        transform:translateY(-8px) scale(.98); opacity:0; pointer-events:none; transition:220ms;
-      }
-      .drawer.open{transform:none; opacity:1; pointer-events:auto;}
-      .drawer-scrim{display:block; position:fixed; inset:0; background:rgba(15,24,34,.35);
-        backdrop-filter:blur(2px); opacity:0; visibility:hidden; transition:200ms; z-index:1090;
-      }
-      .drawer.open ~ .drawer-scrim{opacity:1; visibility:visible;}
-      .drawer .menu{display:grid; gap:10px;}
-      .drawer .menu a{display:block; padding:14px 16px; border-radius:14px; background:#F6F9FE; opacity:1;}
-      .drawer .menu a.active{background:#E9F1FD;}
-      .drawer .menu .cta{background:var(--royal); color:#fff; text-align:center; border:1px solid #163756;}
-    }
-  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dardan Ibri",
+    "url": "https://dardanibri.com/",
+    "image": "https://dardanibri.com/assets/images/web/dardan-portrait-1280.jpg",
+    "email": "mailto:info@dardanibri.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/dardan-ibri-3988591b4/"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Zürich",
+      "addressCountry": "CH"
+    },
+    "knowsAbout": [
+      "Vertrieb und Sales",
+      "B2B-Vertrieb",
+      "B2C-Vertrieb",
+      "Business Development und Geschäftsentwicklung",
+      "Key Account Management",
+      "Leadership und Vertriebsführung",
+      "Training und Wissensvermittlung",
+      "Kommunikation",
+      "Technisches Verständnis",
+      "Technische Produkte und erklärungsbedürftige Lösungen",
+      "Kundenentwicklung",
+      "Vertriebsstrukturen",
+      "Operations und Prozessentwicklung"
+    ]
+  }
+  </script>
 </head>
 
 <body>
-  <div id="top"></div>
+  <a class="skip-link" href="#main-content">Direkt zum Inhalt</a>
 
-  <!-- ====== NAV ====== -->
-  <header>
-    <div class="wrap nav">
-      <div class="brand" id="brandHome" title="Nach oben">
-        <div class="brand-badge">DI</div>
-        <div>Dardan Ibri</div>
-      </div>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner container">
+      <a class="brand" href="#top" aria-label="Dardan Ibri – zum Seitenanfang">
+        <span class="brand-mark" aria-hidden="true">DI</span>
+        <span class="brand-name">Dardan Ibri</span>
+      </a>
 
-      <!-- Desktop-Menü -->
-      <nav class="menu">
-        <a href="#about">Über mich</a>
-        <a href="#werte">Werte</a>
-        <a href="#today">Heute</a>
-        <a href="#partner">Partner &amp; Referenzen</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Menü öffnen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Hauptnavigation">
+        <a href="#profil">Profil</a>
+        <a href="#vertrieb">Vertrieb</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#technik">Technik</a>
         <a href="#einblicke">Einblicke</a>
-        <a href="#kontakt" class="cta">Kontakt</a>
+        <a class="nav-contact" href="#kontakt">Kontakt</a>
       </nav>
     </div>
-
-    <!-- Mobile Hamburger + Drawer -->
-    <button class="hamburger" id="hamburger" aria-label="Menü">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1F4E79" stroke-width="2">
-        <path d="M4 7h16M4 12h16M4 17h16"/>
-      </svg>
-    </button>
-    <div class="drawer" id="drawer">
-      <nav class="menu">
-        <a href="#about">Über mich</a>
-        <a href="#werte">Werte</a>
-        <a href="#today">Heute</a>
-        <a href="#partner">Partner &amp; Referenzen</a>
-        <a href="#einblicke">Einblicke</a>
-        <a href="#kontakt" class="cta">Kontakt</a>
-      </nav>
-    </div>
-    <div class="drawer-scrim" id="scrim"></div>
   </header>
+  <div class="nav-scrim" id="navScrim" aria-hidden="true" hidden></div>
 
-  <!-- ====== HERO ====== -->
-  <section class="hero" id="home">
-    <div class="wrap hero-grid">
-      <div class="fade-in">
-        <span class="badge">Entwickler für Menschen &amp; Business</span>
-        <div class="sp-xs"></div>
-        <h1>
-          <span class="line">Verbindung von</span>
-          <span class="line"><span class="blue key" id="w-logik">Logik</span> und <span class="blue key" id="w-emotion">Emotion</span></span>
-          <span class="line">für messbares</span>
-          <span class="line"><span class="blue key" id="w-wachstum">Wachstum</span>.</span>
-        </h1>
-        <p class="lead">Strukturen gestalten, Menschen stärken und Klarheit schaffen – damit Unternehmen lebendig, wirksam und skalierbar werden.</p>
-        <div class="actions">
-          <a class="btn" href="#kontakt">Kontakt aufnehmen</a>
-          <a class="btn secondary" href="#einblicke">Einblicke ansehen</a>
+  <main id="main-content">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">Technik <span>·</span> Vertrieb <span>·</span> Leadership</p>
+          <h1 id="hero-title">
+            <span>Komplexes verstehen.</span>
+            <span>Klar vermitteln.</span>
+            <span class="accent-text">Entwicklung vorantreiben.</span>
+          </h1>
+          <p class="hero-intro">Ich verbinde technische Substanz mit beratendem Vertrieb, Geschäftsentwicklung und Führung. So bringe ich anspruchsvolle Produkte, Kundenbedürfnisse und Teams auf einen klaren gemeinsamen Kurs.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#profil">Profil kennenlernen</a>
+            <a class="button button-ghost" href="#kontakt">Kontakt</a>
+          </div>
         </div>
+
+        <figure class="hero-portrait" aria-label="Porträt von Dardan Ibri">
+          <div class="portrait-frame">
+            <picture>
+              <source type="image/webp" srcset="assets/images/web/dardan-portrait-640.webp 640w, assets/images/web/dardan-portrait-960.webp 960w, assets/images/web/dardan-portrait-1280.webp 1280w" sizes="(max-width: 760px) 72vw, 360px">
+              <img src="assets/images/web/dardan-portrait-960.jpg" srcset="assets/images/web/dardan-portrait-640.jpg 640w, assets/images/web/dardan-portrait-960.jpg 960w, assets/images/web/dardan-portrait-1280.jpg 1280w" sizes="(max-width: 760px) 72vw, 360px" width="960" height="1707" alt="Dardan Ibri in professionellem Porträt" fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+        </figure>
       </div>
 
-      <div class="hero-card fade-in">
-        <div class="hero-card-inner">
-          <!-- BEFORE/AFTER -->
-          <div class="ba" id="ba">
-            <img src="assets/images/dardan-hero.jpg" alt="Dardan Ibri – Logik (blau)">
-            <img class="after" src="assets/images/dardan-hero2.jpg" alt="Dardan Ibri – Emotion (warm)">
-            <div class="handle" aria-hidden="true">
-              <div class="line"></div>
-              <div class="knob">↔︎</div>
-            </div>
-            <input id="baRange" type="range" min="0" max="100" value="90" aria-label="Logik/Emotion Schieber">
-          </div>
-          <!-- /BEFORE/AFTER -->
-          <div class="hero-name">Dardan Ibri</div>
-        </div>
-      </div>
-    </div>
-  </section>
+      <svg class="ambient-wave hero-wave" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
+        <path class="wave wave-blue-light" data-wave-motion="1" d="M-70 110 C180 32 390 158 650 96 S1080 34 1510 108"></path>
+        <path class="wave wave-blue" data-wave-motion="2" d="M-60 139 C240 72 420 174 690 119 S1110 67 1500 132"></path>
+        <path class="wave wave-orange" data-wave-motion="3" d="M-60 160 C260 104 470 184 720 144 S1160 102 1500 151"></path>
+        <path class="wave wave-blue-deep" data-wave-motion="4" d="M-80 92 C210 151 400 37 690 104 S1130 159 1520 82"></path>
+      </svg>
+    </section>
 
-  <!-- ====== VISION & MISSION ====== -->
-  <section id="vm">
-    <div class="wrap">
-      <div class="section-title"><span class="dot"></span><h2>Vision &amp; Mission</h2></div>
-      <div class="vm">
-        <article class="card fade-in" data-theme="blue">
-          <h3 class="sr-only">Vision</h3>
-          <div style="display:inline-grid;place-items:center;width:40px;height:40px;border:1px solid #DFEAF7;border-radius:12px;background:#F2F7FF;margin-bottom:10px">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1F4E79" stroke-width="2" aria-hidden="true">
-              <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"></path><circle cx="12" cy="12" r="3"></circle>
-            </svg>
-          </div>
-          <p class="lead">Mit Logik und Weitsicht echte Emotionen wecken, um Grossartiges zu erreichen.</p>
-        </article>
-
-        <article class="card fade-in" data-theme="yellow">
-          <h3 class="sr-only">Mission</h3>
-          <div style="display:inline-grid;place-items:center;width:40px;height:40px;border:1px solid #DFEAF7;border-radius:12px;background:#F2F7FF;margin-bottom:10px">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1F4E79" stroke-width="2" aria-hidden="true">
-              <path d="M4 3v18"></path><path d="M4 4h11l-2 3 2 3H4z"></path>
-            </svg>
-          </div>
-          <p class="lead">Menschen und Unternehmen durch Struktur, Strategie und Bewusstsein in nachhaltiges Wachstum führen.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ====== WERTE ====== -->
-  <section id="werte">
-    <div class="wrap">
-      <div class="section-title"><span class="dot"></span><h2>Werte</h2></div>
-      <div class="werte">
-        <div class="value fade-in">
-          <div class="vicon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#1F4E79" stroke-width="2">
-              <circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" r="3"></circle>
-              <path d="M12 4v2M12 18v2M4 12h2M18 12h2"></path>
-            </svg>
-          </div>
-          <div><div class="label">Klarheit</div><p>Einfachheit schafft Fokus.</p></div>
-        </div>
-
-        <div class="value fade-in">
-          <div class="vicon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#1F4E79" stroke-width="2">
-              <path d="M4 16l6-6 4 4 6-6"></path><path d="M14 8h6v6"></path>
-            </svg>
-          </div>
-          <div><div class="label">Entwicklung</div><p>Wachstum entsteht durch Neugier und Mut.</p></div>
-        </div>
-
-        <div class="value fade-in">
-          <div class="vicon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#1F4E79" stroke-width="2">
-              <path d="M12 3l7 3v6c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V6l7-3z"></path>
-              <path d="M9 12l2 2 4-4"></path>
-            </svg>
-          </div>
-          <div><div class="label">Verantwortung</div><p>Erfolg ist das Resultat bewusster Entscheidungen.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ====== ÜBER MICH ====== -->
-  <section id="about">
-    <div class="wrap">
-      <div class="section-title"><span class="dot"></span><h2>Über mich</h2></div>
-      <div class="about">
-        <div class="fade-in">
-          <p>Gelernter Techniker HF Maschinenbau mit internationaler Entwicklungserfahrung – von der Schweiz aus Projekte in Japan, China, Indien, den USA, im Nahen Osten und in Europa realisiert. In Ingenieurbüros verantwortete ich Systementwicklung und internationale Projektleitung.</p>
-          <p>Mit 27 Jahren erfolgte der Wechsel zur Entwicklung von Menschen und Business. In den ersten Jahren im Vertrieb lernte ich die Sprache von Entscheidungen kennen und absolvierte den NLP-Master mit über 60 Ausbildungstagen. So entstand mein Ansatz, Logik mit Emotion zu verbinden und daraus messbare Entwicklung zu schaffen. Seit 2020 begleite ich Unternehmen und Menschen in Unternehmensentwicklung, Coaching und Führung, parallel mit starkem Praxisbezug im Vertrieb.</p>
-
-          <div class="sp-xs"></div>
-          <div class="callout">
-            <p><strong>Früher entwickelte ich Maschinen – heute entwickle ich Menschen.</strong></p>
-            <p>Ich wollte nicht bis zur Pensionierung hinter dem Schreibtisch warten, sondern <strong>Bewegung schaffen</strong>: Menschen stärken, Unternehmen lebendig machen und <strong>Strukturen bauen, die tragen</strong>.</p>
-          </div>
-
-          <div class="sp-sm"></div>
-
-          <div class="timeline">
-            <div class="tl-item"><div class="year">2007–2011</div><div class="node"></div><div class="text">Konstrukteur EFZ – Fundament: Technik und Präzision</div></div>
-            <div class="tl-item"><div class="year">2011–2018</div><div class="node"></div><div class="text">HF Maschinenbau · Entwicklung in Ingenieurbüros, internationale Projektleitungen</div></div>
-            <div class="tl-item"><div class="year">2019–2020</div><div class="node"></div><div class="text">NLP-Master · Verhalten, Kommunikation, Leadership-Kontext</div></div>
-            <div class="tl-item"><div class="year">2019–heute</div><div class="node"></div><div class="text">Vertrieb · Aufbau, Steuerung und Skalierung von Sales-Prozessen</div></div>
-            <div class="tl-item"><div class="year">2020–heute</div><div class="node"></div><div class="text">Unternehmensentwicklung & Coaching · Strukturen, Prozesse, Teams, Führung</div></div>
-          </div>
-
-          <div class="sp-xs"></div>
-          <div class="kpis">
-            <div class="kpi fade-in" data-tone="blue" tabindex="0">
-              <div class="big counter" data-target="5" data-suffix="+">0</div>
-              <div class="label">Jahre Erfahrung</div>
-              <p>Unternehmensentwicklung, Coaching &amp; Führung.</p>
-            </div>
-            <div class="kpi fade-in" data-tone="yellow" tabindex="0">
-              <div class="big counter" data-target="500" data-suffix="+">0</div>
-              <div class="label">Teilnehmende</div>
-              <p>Menschen, die durch meine Ausbildungen und Trainings gewachsen sind.</p>
+    <section class="section profile-section" id="profil" aria-labelledby="profile-title">
+      <div class="container">
+        <div class="profile-grid">
+          <div class="section-copy reveal">
+            <p class="eyebrow">01 · Profil</p>
+            <h2 id="profile-title">Fachwissen, Marktverständnis und Menschenkenntnis verbinden</h2>
+            <div class="prose">
+              <p>Ich denke analytisch, kommuniziere zugänglich und arbeite mit hoher Eigenverantwortung. Mein Schwerpunkt liegt auf Vertrieb und Geschäftsentwicklung – ergänzt durch Führung, Training und die Fähigkeit, anspruchsvolle Produkte fachlich einzuordnen.</p>
+              <p>Ich höre genau hin, erkenne Zusammenhänge schnell und mache aus offenen Themen konkrete nächste Schritte. Dabei verbinde ich eine klare Struktur mit einer präsenten, verbindlichen Zusammenarbeit.</p>
             </div>
           </div>
+
+          <div class="competency-rail reveal" aria-label="Zentrale Kompetenzen">
+            <article>
+              <span class="competency-icon" data-icon="business" aria-hidden="true"></span>
+              <div>
+                <span class="rail-index">01</span>
+                <h3>Geschäft entwickeln</h3>
+                <p>Kundenbedürfnisse erkennen, Chancen strukturieren und Angebote in den Markt bringen.</p>
+              </div>
+            </article>
+            <article>
+              <span class="competency-icon" data-icon="people" aria-hidden="true"></span>
+              <div>
+                <span class="rail-index">02</span>
+                <h3>Menschen führen</h3>
+                <p>Orientierung geben, Verantwortung klären und selbstständiges Handeln stärken.</p>
+              </div>
+            </article>
+            <article>
+              <span class="competency-icon" data-icon="circuit" aria-hidden="true"></span>
+              <div>
+                <span class="rail-index">03</span>
+                <h3>Technik einordnen</h3>
+                <p>Fachliche Zusammenhänge erfassen und in relevanten Kundennutzen übersetzen.</p>
+              </div>
+            </article>
+          </div>
         </div>
 
-        <div class="photo fade-in">
-          <img src="assets/images/ref6.jpg" alt="Dardan Ibri – bei einem Referat">
+        <div class="profile-markers reveal" aria-label="Zusätzliche Erfahrungsnachweise">
+          <article class="profile-marker glass-card">
+            <p class="profile-marker-value">6<span>+</span> <small>Jahre</small></p>
+            <p class="profile-marker-label">Erfahrung in Vertrieb, Leadership und Geschäftsentwicklung</p>
+          </article>
+          <article class="profile-marker profile-marker-wide glass-card">
+            <p class="profile-marker-value">7<span>+</span> <small>Branchen</small></p>
+            <div>
+              <p class="profile-marker-label">Branchenübergreifende Erfahrung</p>
+              <p class="profile-marker-context">Erfahrung in Technik und Industrie, Finanzdienstleistungen, Immobilien, Personalvermittlung, Bildung und Weiterbildung, digitalen Geschäftsmodellen sowie Vitalität und Gesundheit.</p>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ====== HEUTE ====== -->
-  <section id="today">
-    <div class="wrap">
-      <div class="section-title"><span class="dot"></span><h2>Heute</h2></div>
-      <div class="heute">
-        <article class="card fade-in">
-          <h3>Im Unternehmen</h3>
-          <p>Heute setze ich meine Erfahrung im Vertrieb, als Referent und in gezielten Ausbildungen ein, um Unternehmen in ihrer Struktur-, Prozess- und Teamentwicklung aktiv mitzugestalten. Dabei verbindet sich strategisches Denken mit emotionaler Intelligenz für nachhaltige, lebendige Veränderungen.</p>
-          <p>Dies geschieht bei den Unternehmen MG Coaching (Personal- und Business-Coaching) und Evergrow (Wachstum und Vertrieb).</p>
-
-          <div class="sp-md"></div>
-          <div class="kpis">
-            <div class="kpi fade-in" data-tone="blue" tabindex="0">
-              <div class="big counter" data-target="3500" data-suffix="+">0</div>
-              <div class="label">investierte Stunden</div>
-              <p>Praxis in Entwicklung &amp; Umsetzung.</p>
-            </div>
-            <div class="kpi fade-in" data-tone="yellow" tabindex="0">
-              <div class="big counter" data-target="150" data-suffix="+">0</div>
-              <div class="label">Ausbildungstage</div>
-              <p>Intensive Schulungen &amp; Trainings.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="card subtle fade-in">
-          <h3>Als Referent &amp; Impulsgeber</h3>
-          <p>Dieses Wissen, diese Strukturen und die dafür nötigen emotionalen Impulse gebe ich seit <strong>mehreren Jahren</strong> an Kunden und Partnern aus verschiedensten Branchen weiter.</p>
-
-          <div class="big-question" style="color:var(--yellow);font-family:'Poppins';font-weight:800;font-size:clamp(1.3rem,2.8vw,2rem);margin:12px 0 10px;">
-            Warum funktioniert das in allen Bereichen der Wirtschaft?
-          </div>
-
-          <p>Weil es nie allein um das Produkt oder die Dienstleistung geht – sondern um das <strong>WARUM</strong> dahinter: den Sinn, der Menschen bewegt, und die Haltung, die Erfolg möglich macht.</p>
-          <p class="muted" style="color:#d7e6f7">Zusammenarbeit u. a. mit SSM Partner (Broker), Allianz (Versicherung), Properti (Immobilien), ICM Bau (Personalvermittlung) und weiteren Unternehmen.</p>
-
-          <div class="sp-xs"></div>
-          <div class="kpis">
-            <div class="kpi fade-in" data-tone="blue" tabindex="0">
-              <div class="big counter" data-target="6">0</div>
-              <div class="label">Branchen</div>
-              <p>Finanzen, Personalvermittlung, Immobilien, Bildung, Vitalität, Vertrieb.</p>
-            </div>
-            <div class="kpi fade-in" data-tone="yellow" tabindex="0">
-              <div class="big counter" data-target="98" data-suffix="%">0</div>
-              <div class="label">Zufriedenheit</div>
-              <p>Durchschnittliche Bewertung der Teilnehmenden.</p>
-            </div>
-          </div>
-        </article>
+    <aside class="drive-bridge" aria-labelledby="drive-title">
+      <div class="container">
+        <div class="drive-inner reveal">
+          <span class="drive-rule" aria-hidden="true"></span>
+          <p class="drive-kicker personal-label" id="drive-title">Mein Antrieb</p>
+          <p class="drive-statement">Mich motiviert, an Lösungen mitzuwirken, die wirtschaftlich überzeugen und zugleich einen echten, <span>langfristigen Nutzen</span> für Menschen, Unternehmen und Gesellschaft schaffen. <span>Entwicklung</span> ist für mich dann wertvoll, wenn sie konkret verbessert, vereinfacht oder Neues möglich macht.</p>
+        </div>
       </div>
-    </div>
-  </section>
+    </aside>
 
-  <!-- ====== PARTNER ====== -->
-  <section id="partner">
-    <div class="wrap">
-      <div class="section-title"><span class="dot"></span><h2>Partner &amp; Referenzen</h2></div>
-      <div class="logos fade-in" aria-label="Ausgewählte Partner und Referenzen">
-        <div class="logo"><img src="assets/logos/mg.png" alt="MG Coaching"></div>
-        <div class="logo"><img src="assets/logos/evergrow.png" alt="Evergrow"></div>
-        <div class="logo"><img src="assets/logos/ssm.png" alt="SSM Partner"></div>
-        <div class="logo"><img src="assets/logos/allianz.png" alt="Allianz"></div>
-        <div class="logo"><img src="assets/logos/properti.png" alt="Properti"></div>
-        <div class="logo"><img src="assets/logos/icm.png" alt="ICM Bau"></div>
+    <section class="contribution-section" aria-labelledby="contribution-title">
+      <div class="container">
+        <header class="contribution-heading">
+          <p class="contribution-kicker personal-label" data-contribution-intro>Mein Beitrag</p>
+          <h2 id="contribution-title" data-contribution-intro>Von der Idee zur nachhaltigen Wirkung.</h2>
+          <p data-contribution-intro>Aus Ideen entstanden technische Lösungen, Produkte, Angebote und Vertriebsmodelle, die nicht nur eingeführt, sondern anhand von Markt, Kundenbedürfnissen und neuen Erkenntnissen kontinuierlich weiterentwickelt wurden. Mein Beitrag lag dabei häufig an der Schnittstelle von Technik, Produktgestaltung, Vertrieb, Führung, Prozessen und Umsetzung.</p>
+        </header>
+
+        <div class="contribution-matrix" aria-label="Drei Wirkungsfelder meines Beitrags">
+          <div class="contribution-fields" role="list">
+            <article class="contribution-field" role="listitem">
+              <div class="contribution-field-heading">
+                <span class="contribution-icon" data-icon="innovation" aria-hidden="true"></span>
+                <span class="contribution-index">01</span>
+              </div>
+              <h3>Technik und Innovation</h3>
+              <p class="contribution-copy">Mitentwicklung technischer Systeme und Anlagen, die weltweit in Forschung, Industrie und internationalen Grossprojekten eingesetzt werden.</p>
+              <div class="contribution-effect">
+                <span>Wirkung</span>
+                <p>Technischen Fortschritt ermöglichen und komplexe Anforderungen in funktionierende Lösungen übersetzen.</p>
+              </div>
+            </article>
+
+            <article class="contribution-field" role="listitem">
+              <div class="contribution-field-heading">
+                <span class="contribution-icon" data-icon="market" aria-hidden="true"></span>
+                <span class="contribution-index">02</span>
+              </div>
+              <h3>Geschäft und Markt</h3>
+              <p class="contribution-copy">Produkte, Angebote und Vertriebsmodelle von der Idee über die Markteinführung bis zur laufenden Anpassung und Skalierung begleitet.</p>
+              <div class="contribution-effect">
+                <span>Wirkung</span>
+                <p>Aus Potenzial marktfähige, tragfähige und weiterentwickelbare Lösungen schaffen.</p>
+              </div>
+            </article>
+
+            <article class="contribution-field" role="listitem">
+              <div class="contribution-field-heading">
+                <span class="contribution-icon" data-icon="organisation" aria-hidden="true"></span>
+                <span class="contribution-index">03</span>
+              </div>
+              <h3>Menschen und Organisation</h3>
+              <p class="contribution-copy">Wissen vermittelt, Mitarbeitende geführt und verständliche Strukturen für eigenverantwortliche Umsetzung aufgebaut.</p>
+              <div class="contribution-effect">
+                <span>Wirkung</span>
+                <p>Menschen befähigen und Entwicklung dauerhaft in der Organisation verankern.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="contribution-result">
+            <p class="contribution-result-label">Gemeinsame Wirkung</p>
+            <p>Wert entsteht dort, wo technische Möglichkeiten, Marktbedürfnisse und Menschen zu einer tragfähigen Lösung zusammenfinden.</p>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ====== SLOGAN ====== -->
-  <section class="slogan">
-    <div class="wrap">
-      <p class="quote">
-        <span class="line">Logik bringt <span class="accent-yellow">Klarheit</span>.</span>
-        <span class="line">Emotion bringt <span class="accent-yellow">Energie</span>.</span>
-        <span class="line">Beides schafft <span class="accent-yellow">Wachstum</span>.</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- ====== EINBLICKE ====== -->
-  <section id="einblicke">
-    <div class="wrap">
-      <div class="section-title"><span class="dot"></span><h2>Einblicke</h2></div>
-      <div class="slider fade-in" aria-label="Fotos aus Referaten – automatisch und manuell steuerbar">
-        <div class="slides" id="slides">
-          <div class="slide"><img src="assets/images/ref1.jpg" alt="Referat – Einblick 1"></div>
-          <div class="slide"><img src="assets/images/ref2.jpg" alt="Referat – Einblick 2"></div>
-          <div class="slide"><img src="assets/images/ref3.jpg" alt="Referat – Einblick 3"></div>
-          <div class="slide"><img src="assets/images/ref4.jpg" alt="Referat – Einblick 4"></div>
-          <div class="slide"><img src="assets/images/ref5.jpg" alt="Referat – Einblick 5"></div>
-          <div class="slide"><img src="assets/images/ref6.jpg" alt="Referat – Einblick 6"></div>
-          <div class="slide"><img src="assets/images/ref7.jpg" alt="Referat – Einblick 7"></div>
-          <div class="slide"><img src="assets/images/ref8.jpg" alt="Referat – Einblick 8"></div>
-          <div class="slide"><img src="assets/images/ref9.jpg" alt="Referat – Einblick 9"></div>
-          <div class="slide"><img src="assets/images/ref10.jpg" alt="Referat – Einblick 10"></div>
-          <div class="slide"><img src="assets/images/ref11.jpg" alt="Referat – Einblick 11"></div>
-          <div class="slide"><img src="assets/images/ref12.jpg" alt="Referat – Einblick 12"></div>
+    <section class="proof-section" aria-labelledby="proof-title">
+      <div class="container">
+        <div class="proof-heading reveal">
+          <p class="eyebrow personal-eyebrow"><span class="personal-label">Konkrete Nachweise</span></p>
+          <h2 id="proof-title">Erfahrung, die Wirkung sichtbar macht</h2>
         </div>
 
-        <button class="nav-btn nav-prev" aria-label="Vorheriges Bild" id="prev">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f2c48" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
-        </button>
-        <button class="nav-btn nav-next" aria-label="Nächstes Bild" id="next">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f2c48" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
-        </button>
-
-        <div class="dots" id="dots" aria-hidden="true"></div>
+        <div class="proof-grid" aria-label="Vier Erfahrungsnachweise">
+          <article class="proof-card glass-card reveal">
+            <p class="proof-value">300<span>+</span></p>
+            <h3>Persönliche B2C-Abschlüsse</h3>
+            <p>In sechs Jahren im beratungsintensiven Umfeld der Erwachsenenbildung.</p>
+          </article>
+          <article class="proof-card glass-card reveal">
+            <p class="proof-value">550<span>+</span></p>
+            <h3>Teilnehmende</h3>
+            <p>In Trainings, Ausbildungen, Seminaren und Workshops.</p>
+          </article>
+          <article class="proof-card glass-card reveal">
+            <p class="proof-value">150<span>+</span></p>
+            <h3>Ausbildungs- und Trainingstage</h3>
+            <p>In Verkauf, Leadership, Kommunikation und persönlicher Entwicklung.</p>
+          </article>
+          <article class="proof-card glass-card reveal">
+            <p class="proof-value">15<span>+</span></p>
+            <h3>Mitarbeitende geführt und entwickelt</h3>
+            <p>Führung und operative Steuerung von Vertriebsteams mit zeitweise über 15 Mitarbeitenden.</p>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ====== KONTAKT ====== -->
-  <section id="kontakt">
-    <div class="wrap">
-      <div class="section-title"><span class="dot"></span><h2>Kontakt</h2></div>
-      <div class="contact">
-        <div class="card fade-in">
-          <h3>Privat</h3>
-          <p>Verheiratet, ein Sohn, wohnhaft im Grossraum Zürich.</p>
-          <div class="list">
-            <span class="pill" aria-label="Wohnort">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E79" stroke-width="2"><path d="M3 10l9-7 9 7"/><path d="M9 22V12h6v10"/></svg>
-              Grossraum Zürich
-            </span>
+    <section class="section sales-section" id="vertrieb" aria-labelledby="sales-title">
+      <div class="container sales-layout">
+        <div class="section-copy reveal">
+          <p class="eyebrow">02 · Vertrieb &amp; Geschäftsentwicklung</p>
+          <h2 id="sales-title">Verkaufen heisst, Entscheidungen fundiert zu begleiten</h2>
+          <div class="prose">
+            <p>Im Verkauf verbinde ich Wissen, Klarheit und einen verlässlichen Beziehungsaufbau. In sechs Jahren im beratungsintensiven Umfeld der Erwachsenenbildung erzielte ich über 300 persönliche B2C-Abschlüsse.</p>
+            <p>Im B2B-Vertrieb habe ich Kunden und Unternehmensprojekte gewonnen, Produkte, Angebote und Vertriebsmodelle mitentwickelt und diese in der Geschäftsentwicklung über die Umsetzung hinaus an Markt und Kundenbedürfnisse angepasst sowie für eine skalierbare Weiterentwicklung strukturiert.</p>
+            <p>Meine Erfahrung reicht über den direkten Verkauf hinaus: Projekte begleitete ich von der Idee über Produktentwicklung, Positionierung und Verkaufsstruktur bis zur Markteinführung und zum ersten Verkauf.</p>
           </div>
         </div>
 
-        <div class="card fade-in">
-          <h3>Referenzen</h3>
-          <p>Detaillierte Referenzen stelle ich auf Anfrage gerne zur Verfügung.</p>
-          <div class="list">
-            <span class="pill">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E79" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
-              Referenzen auf Anfrage
-            </span>
+        <div class="market-journey" aria-label="Entwicklung von der Idee bis zur skalierbaren Umsetzung">
+          <p class="journey-kicker">Geschäftsentwicklung in der Praxis</p>
+          <ol>
+            <li><span>01</span><strong>Idee</strong></li>
+            <li><span>02</span><strong>Produkt und Angebot</strong></li>
+            <li><span>03</span><strong>Vertriebsstruktur</strong></li>
+            <li><span>04</span><strong>Markt</strong></li>
+            <li><span>05</span><strong>Erster Verkauf</strong></li>
+            <li><span>06</span><strong>Weiterentwicklung</strong></li>
+            <li><span>07</span><strong>Skalierung</strong></li>
+          </ol>
+          <p>Von der ersten Idee über Markteinführung und Verkauf bis zur kontinuierlichen Weiterentwicklung und skalierbaren Umsetzung.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-connector" aria-hidden="true">
+      <svg class="ambient-wave" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path class="wave wave-blue-light" data-wave-motion="2" d="M-50 60 C220 2 470 113 730 58 S1160 13 1490 69"></path>
+        <path class="wave wave-orange" data-wave-motion="3" d="M-50 84 C250 27 480 126 750 79 S1180 42 1490 91"></path>
+        <path class="wave wave-blue-deep" data-wave-motion="4" d="M-60 47 C250 100 470 18 760 65 S1180 105 1500 51"></path>
+      </svg>
+    </div>
+
+    <section class="section leadership-section" id="leadership" aria-labelledby="leadership-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 · Leadership &amp; Training</p>
+          <h2 id="leadership-title">Klarheit schaffen. Verantwortung ermöglichen.</h2>
+          <p>Führung zeigt sich für mich darin, wie gut Menschen ihren Auftrag verstehen, Entscheidungen treffen und im Alltag wirksam handeln können.</p>
+        </div>
+
+        <div class="leadership-layout">
+          <article class="leadership-panel reveal">
+            <p class="panel-index">Führung</p>
+            <h3>Orientierung für die gemeinsame Umsetzung</h3>
+            <p>Verantwortung übernahm ich für die Führung und operative Steuerung wachsender Vertriebsteams mit zeitweise über 15 Mitarbeitenden. Dazu gehörten regelmässige Teammeetings, Vertriebs- und Zielsteuerung sowie die Entwicklung klarer Verantwortlichkeiten und umsetzbarer Prozesse.</p>
+            <p>Diese Klarheit stärkte Orientierung, Verbindlichkeit und die selbstständige Umsetzung im Alltag.</p>
+          </article>
+
+          <article class="leadership-panel leadership-panel-accent reveal">
+            <p class="panel-index">Training</p>
+            <h3>Wissen so aufbereiten, dass es anwendbar wird</h3>
+            <p>Ich bringe umfassende Erfahrung in der Konzeption und Durchführung von Produkt-, Verkaufs-, Kommunikations- und Leadership-Schulungen mit.</p>
+            <p>Die Vermittlung erfolgt praxisnah, anschaulich und zielgruppengerecht – mit verständlichen Beispielen, klaren Modellen und direktem Bezug zum Arbeitsalltag.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section technical-section" id="technik" aria-labelledby="technical-title">
+      <div class="container technical-grid">
+        <div class="section-copy reveal">
+          <p class="eyebrow">04 · Technisches Fundament</p>
+          <h2 id="technical-title">Technische Substanz als Vertriebsstärke</h2>
+          <div class="prose">
+            <p>Mein technisches Fundament ermöglicht mir, anspruchsvolle Produkte und Systeme schnell zu verstehen, mit Fachpersonen auf Augenhöhe zu kommunizieren und technische Zusammenhänge in verständlichen Kundennutzen zu übersetzen.</p>
+            <p>Die Basis bilden meine Ausbildung zum Konstrukteur EFZ, der Abschluss als Techniker HF Maschinenbau sowie praktische Erfahrung in der Maschinen- und Anlagenentwicklung. Technisches Systemdenken, internationale Schnittstellen und mein laufendes Interesse an neuen Entwicklungen ergänzen dieses Fundament.</p>
           </div>
         </div>
 
-        <div class="card fade-in">
-          <h3>Zusammenarbeit</h3>
-          <p>Für Anfragen zu Referaten, Unternehmensentwicklung oder Zusammenarbeit:</p>
-          <div class="list">
-            <a class="pill" href="mailto:info@dardanibri.com">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4E79" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
-              info@dardanibri.com
+        <ol class="technical-path reveal" aria-label="Vom technischen Verständnis zum Kundennutzen">
+          <li>
+            <span class="technical-icon" data-icon="scan" aria-hidden="true"></span>
+            <span><small>01</small><strong>Verstehen</strong></span>
+          </li>
+          <li>
+            <span class="technical-icon" data-icon="layers" aria-hidden="true"></span>
+            <span><small>02</small><strong>Einordnen</strong></span>
+          </li>
+          <li>
+            <span class="technical-icon" data-icon="message" aria-hidden="true"></span>
+            <span><small>03</small><strong>Erklären</strong></span>
+          </li>
+          <li>
+            <span class="technical-icon" data-icon="check" aria-hidden="true"></span>
+            <span><small>04</small><strong>Nutzen vermitteln</strong></span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section values-section" aria-labelledby="values-title">
+      <div class="container">
+        <div class="values-heading reveal">
+          <p class="eyebrow personal-eyebrow"><span class="personal-label">Arbeitsweise</span></p>
+          <h2 id="values-title">Wofür ich stehe</h2>
+        </div>
+
+        <div class="values-line reveal">
+          <article class="value-item">
+            <span class="value-icon" data-icon="focus" aria-hidden="true"></span>
+            <h3>Klarheit</h3>
+            <p>Komplexe Themen verständlich machen, Prioritäten setzen und Orientierung schaffen.</p>
+          </article>
+          <article class="value-item">
+            <span class="value-icon" data-icon="shield" aria-hidden="true"></span>
+            <h3>Verantwortung</h3>
+            <p>Themen selbstständig vorantreiben, Entscheidungen tragen und Zusagen konsequent umsetzen.</p>
+          </article>
+          <article class="value-item">
+            <span class="value-icon" data-icon="growth" aria-hidden="true"></span>
+            <h3>Entwicklung</h3>
+            <p>Neues lernen, Bestehendes verbessern und Fortschritt aktiv gestalten.</p>
+          </article>
+        </div>
+
+        <div class="personal-motto reveal" aria-label="Persönlicher Leitsatz">
+          <div class="quote-inner">
+            <p class="motto-kicker personal-label">Mein Leitsatz</p>
+            <p class="motto-text"><span class="quote-line-one">Wirkung entsteht, wenn</span><strong class="quote-line-two">Wissen verständlich wird.</strong></p>
+            <span class="motto-underline" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section insights-section" id="einblicke" aria-labelledby="insights-title">
+      <div class="container">
+        <div class="insights-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Einblicke</p>
+            <h2 id="insights-title">Präsenz und Kommunikation in der Praxis</h2>
+          </div>
+          <p>Ausgewählte Eindrücke aus Präsentationen, Trainings und der Arbeit mit Gruppen.</p>
+        </div>
+
+        <div class="gallery-shell reveal" id="insightsGallery">
+          <figure class="gallery-fallback gallery-card">
+            <div class="gallery-stage">
+              <picture>
+                <source type="image/webp" srcset="assets/images/web/insight-presentation-640.webp 640w, assets/images/web/insight-presentation-960.webp 960w, assets/images/web/insight-presentation-1440.webp 1440w" sizes="(max-width: 760px) 92vw, 980px">
+                <img class="gallery-image" src="assets/images/web/insight-presentation-960.jpg" srcset="assets/images/web/insight-presentation-640.jpg 640w, assets/images/web/insight-presentation-960.jpg 960w, assets/images/web/insight-presentation-1440.jpg 1440w" sizes="(max-width: 760px) 92vw, 1120px" width="960" height="720" alt="Dardan Ibri bei einer Präsentation vor einer Gruppe" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <figcaption>Präsentation und Wissensvermittlung</figcaption>
+          </figure>
+
+          <div class="swiper gallery-swiper" aria-label="Einblicke in Präsentationen und Trainings">
+            <div class="swiper-wrapper"></div>
+            <div class="gallery-controls">
+              <button class="gallery-button gallery-prev" type="button" aria-label="Vorheriges Bild">
+                <span data-gallery-icon="previous" aria-hidden="true"></span>
+              </button>
+              <div class="gallery-pagination"></div>
+              <button class="gallery-button gallery-autoplay" type="button" aria-label="Galerie pausieren" aria-pressed="false">
+                <span class="gallery-autoplay-pause" data-gallery-icon="pause" aria-hidden="true"></span>
+                <span class="gallery-autoplay-play" data-gallery-icon="play" aria-hidden="true" hidden></span>
+              </button>
+              <button class="gallery-button gallery-next" type="button" aria-label="Nächstes Bild">
+                <span data-gallery-icon="next" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="kontakt" aria-labelledby="contact-title">
+      <svg class="ambient-wave contact-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path class="wave wave-blue-light" data-wave-motion="1" d="M-30 73 C270 18 450 104 720 64 S1160 15 1470 78"></path>
+        <path class="wave wave-orange" data-wave-motion="3" d="M-30 96 C300 46 490 121 760 86 S1190 50 1470 99"></path>
+        <path class="wave wave-blue-deep" data-wave-motion="4" d="M-40 54 C260 107 480 23 750 67 S1170 111 1480 59"></path>
+      </svg>
+
+      <div class="container contact-layout">
+        <div class="section-copy reveal">
+          <p class="eyebrow">06 · Beitrag &amp; Kontakt</p>
+          <h2 id="contact-title">Wo mein Profil besonders gut eingesetzt ist</h2>
+          <div class="prose">
+            <p>Meinen grössten Beitrag leiste ich dort, wo erklärungsbedürftige Produkte auf Kunden, Markt und Organisation treffen.</p>
+            <p>Besonders passend sind Funktionen in technischem Vertrieb, Field Sales, Key Account Management, Sales Management und Geschäftsentwicklung sowie vertriebsnahe Führungs-, Entwicklungs- und Operations-Funktionen.</p>
+          </div>
+
+          <div class="principles" aria-label="Arbeitsprinzipien">
+            <span>schnell erfassen</span>
+            <span>anschaulich erklären</span>
+            <span>konsequent vorantreiben</span>
+          </div>
+        </div>
+
+        <aside class="contact-card glass-card reveal" aria-label="Kontaktmöglichkeiten">
+          <p class="contact-kicker">Beruflicher Austausch</p>
+          <h3>Lassen Sie uns ins Gespräch kommen.</h3>
+          <p>Für einen persönlichen Austausch erreichen Sie mich per E-Mail oder über LinkedIn.</p>
+          <div class="contact-links">
+            <a href="mailto:info@dardanibri.com">
+              <span>E-Mail</span>
+              <strong>info@dardanibri.com</strong>
             </a>
-            <a class="pill" href="https://www.linkedin.com/in/dardan-ibri-3988591b4/" target="_blank" rel="noopener">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="#1F4E79" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM0 8.98h5V24H0zM8.98 8.98H14v2.05h.07c.7-1.33 2.42-2.74 4.98-2.74C23.6 8.29 24 11.1 24 15.06V24h-5v-8.02c0-1.91-.03-4.36-2.66-4.36-2.66 0-3.07 2.07-3.07 4.22V24H8.98z"/></svg>
-              LinkedIn
+            <a href="https://www.linkedin.com/in/dardan-ibri-3988591b4/" target="_blank" rel="noopener noreferrer">
+              <span>Netzwerk</span>
+              <strong>LinkedIn</strong>
             </a>
+            <div>
+              <span>Standort</span>
+              <strong>Region Zürich</strong>
+            </div>
           </div>
-        </div>
+        </aside>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ====== FOOTER ====== -->
-  <footer>
-    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap">
-      <div>© <span id="year"></span> Dardan Ibri</div>
-      <div></div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Dardan Ibri</p>
+      <p>Technik · Vertrieb · Leadership</p>
     </div>
   </footer>
-
-  <script>
-    // Jahr im Footer
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Brand click => nach oben
-    document.getElementById('brandHome').addEventListener('click', (e)=>{
-      e.preventDefault();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    // Fade-in Observer + Slogan reveal
-    const io = new IntersectionObserver((entries)=>{
-      entries.forEach(e=>{
-        if(e.isIntersecting){
-          e.target.classList.add('appear');
-          io.unobserve(e.target);
-        }
-      });
-    }, {threshold:.16});
-    document.querySelectorAll('.fade-in, .slogan').forEach(el=>io.observe(el));
-
-    // Active nav item on scroll
-    const navLinks = Array.from(document.querySelectorAll('.menu a[href^="#"]'));
-    const sectionsMap = navLinks.map(a => {
-      const id = a.getAttribute('href').slice(1);
-      return { a, el: document.getElementById(id) };
-    }).filter(x => x.el);
-    const spy = new IntersectionObserver((entries)=>{
-      entries.forEach(entry=>{
-        const s = sectionsMap.find(x => x.el === entry.target);
-        if(!s) return;
-        if(entry.isIntersecting){
-          navLinks.forEach(l => l.classList.remove('active'));
-          s.a.classList.add('active');
-        }
-      });
-    }, { root: null, rootMargin: "-40% 0px -55% 0px", threshold: 0 });
-    sectionsMap.forEach(({el}) => spy.observe(el));
-    navLinks.forEach(l=>{
-      l.addEventListener('click', e=>{
-        const id = l.getAttribute('href').slice(1);
-        const target = document.getElementById(id);
-        if(!target) return;
-        e.preventDefault();
-        target.scrollIntoView({behavior:'smooth', block:'start'});
-        history.pushState(null, "", `#${id}`);
-      });
-    });
-
-    /* ====== Mobile Drawer ====== */
-    const ham = document.getElementById('hamburger');
-    const drawer = document.getElementById('drawer');
-    const scrim = document.getElementById('scrim');
-    function openDrawer(open){
-      drawer.classList.toggle('open', open);
-      scrim.classList.toggle('open', open);
-      document.body.style.overflow = open ? 'hidden' : '';
-      if(open) drawer.querySelector('a').focus();
-    }
-    ham?.addEventListener('click', ()=>openDrawer(!drawer.classList.contains('open')));
-    scrim?.addEventListener('click', ()=>openDrawer(false));
-    window.addEventListener('keydown', (e)=>{ if(e.key==='Escape') openDrawer(false); });
-    drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', ()=>openDrawer(false)));
-
-    /* ====== BEFORE/AFTER ====== */
-    const ba = document.getElementById('ba');
-    const baRange = document.getElementById('baRange');
-    const setSplit = v => ba.style.setProperty('--split', v);
-
-    // Start 90/10 (Logik dominant)
-    setSplit(baRange.value || 90);
-
-    // Farbwechsel der Wörter, wenn Emotion > 60% sichtbar (=> split < 40)
-    const keys = document.querySelectorAll('.key');
-    function updateWordsBySplit(split){
-      const emotionVisible = 100 - split;
-      const warm = emotionVisible > 60;
-      keys.forEach(el => el.classList.toggle('warm', warm));
-      keys.forEach(el => el.classList.toggle('blue', !warm));
-    }
-    updateWordsBySplit(Number(baRange.value || 90));
-
-    baRange.addEventListener('input', e => {
-      const v = Number(e.target.value);
-      setSplit(v);
-      updateWordsBySplit(v);
-    });
-
-    // Sanfte Pointer-Gesten: Dead-Zone + Scroll sperren während Drag
-    ba.addEventListener('pointerdown', (e)=>{
-      e.preventDefault();
-      ba.setPointerCapture?.(e.pointerId);
-      document.body.style.overflow = 'hidden';
-
-      const rect = ba.getBoundingClientRect();
-      let startX = e.clientX, startY = e.clientY, dragging = false;
-
-      const move = (ev)=>{
-        const dx = Math.abs(ev.clientX - startX);
-        const dy = Math.abs(ev.clientY - startY);
-        if(!dragging && dx < 6 && dy < 12) return;
-        dragging = true;
-        const p = Math.min(100, Math.max(0, ((ev.clientX - rect.left) / rect.width) * 100));
-        const pv = p.toFixed(0);
-        baRange.value = pv;
-        setSplit(pv);
-        updateWordsBySplit(Number(pv));
-        ev.preventDefault();
-      };
-      const up = ()=>{
-        document.body.style.overflow = '';
-        window.removeEventListener('pointermove', move);
-        window.removeEventListener('pointerup', up);
-        ba.releasePointerCapture?.(e.pointerId);
-      };
-      window.addEventListener('pointermove', move, {passive:false});
-      window.addEventListener('pointerup', up, {passive:false});
-    });
-
-    /* ====== Slider (Einblicke) ====== */
-    const slides = document.getElementById('slides');
-    const slideEls = Array.from(slides.children);
-    const prev = document.getElementById('prev');
-    const next = document.getElementById('next');
-    const dotsWrap = document.getElementById('dots');
-    let idx = 0;
-    slideEls.forEach((_,i)=>{
-      const d=document.createElement('button');
-      d.className='dot'+(i===0?' active':'');
-      d.addEventListener('click',()=>goTo(i,true));
-      dotsWrap.appendChild(d);
-    });
-    const dots = Array.from(dotsWrap.children);
-    function render(){ slides.style.transform = `translateX(${-idx*100}%)`; dots.forEach((d,i)=>d.classList.toggle('active', i===idx)); }
-    function goTo(target,user){ idx=(target+slideEls.length)%slideEls.length; render(); if(user) resetTimer(); }
-    function nextSlide(user){ goTo(idx+1,user); }
-    function prevSlide(user){ goTo(idx-1,user); }
-    next.addEventListener('click',()=>nextSlide(true));
-    prev.addEventListener('click',()=>prevSlide(true));
-    let timer=setInterval(nextSlide,3000);
-    function resetTimer(){ clearInterval(timer); timer=setInterval(nextSlide,3000); }
-    const slider=document.querySelector('.slider');
-    slider.addEventListener('mouseenter',()=>clearInterval(timer));
-    slider.addEventListener('mouseleave',resetTimer);
-    slider.addEventListener('focusin',()=>clearInterval(timer));
-    slider.addEventListener('focusout',resetTimer);
-
-    /* ====== KPI Count-Up ====== */
-    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function formatCH(num){ return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, "’"); }
-    function countUp(el){
-      const target = Number(el.dataset.target || 0);
-      const suffix = el.dataset.suffix || '';
-      if(prefersReduced){ el.textContent = formatCH(target) + (suffix || ''); return; }
-      const dur = 1400; const start = performance.now();
-      const from = 0;
-      const ease = t => 1 - Math.pow(1 - t, 3);
-      function tick(now){
-        const p = Math.min(1, (now - start)/dur);
-        const val = Math.round(from + (target - from) * ease(p));
-        el.textContent = formatCH(val) + (suffix || '');
-        if(p < 1) requestAnimationFrame(tick);
-      }
-      requestAnimationFrame(tick);
-    }
-    document.querySelectorAll('.counter').forEach(el=>{
-      const io2 = new IntersectionObserver((ents,obs)=>{
-        ents.forEach(e=>{ if(e.isIntersecting){ countUp(el); obs.unobserve(el);} });
-      },{threshold:.5});
-      io2.observe(el);
-    });
-  </script>
 </body>
 </html>
