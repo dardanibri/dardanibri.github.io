@@ -1,0 +1,32 @@
+{
+  "name": "dardanibri.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Statisches Persönlichkeits- und Kompetenzprofil von Dardan Ibri",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dardanibri/dardanibri.github.io.git"
+  },
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/dardanibri/dardanibri.github.io/issues"
+  },
+  "homepage": "https://github.com/dardanibri/dardanibri.github.io#readme",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.0",
+    "gsap": "^3.15.0",
+    "lottie-web": "^5.13.0",
+    "lucide": "^1.28.0",
+    "swiper": "^14.0.7"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.3",
+    "vite": "^8.2.0"
+  }
+}
