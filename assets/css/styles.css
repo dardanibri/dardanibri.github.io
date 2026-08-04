@@ -2374,6 +2374,26 @@ h3 {
     width: calc(100% - 40px);
   }
 
+  .hero-grid,
+  .hero-copy,
+  #hero-title,
+  #hero-title > span,
+  .hero-intro,
+  .hero-actions {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #hero-title > span {
+    overflow-wrap: normal;
+    white-space: normal;
+  }
+
+  .hero-intro {
+    overflow-wrap: break-word;
+    white-space: normal;
+  }
+
   .brand-name {
     font-size: 0.88rem;
   }
